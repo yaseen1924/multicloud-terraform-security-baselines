@@ -1,0 +1,5 @@
+aws_region   = "us-east-1"
+project_name = "devsecops-core"
+environment  = "prod"
+owner        = "platform-security"
+cost_center  = "CC-4100"

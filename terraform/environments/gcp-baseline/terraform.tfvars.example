@@ -1,0 +1,6 @@
+gcp_project_id = "example-devsecops-project"
+region         = "us-central1"
+project_name   = "devsecops-core"
+environment    = "prod"
+owner          = "platform-security"
+cost_center    = "cc-4100"
